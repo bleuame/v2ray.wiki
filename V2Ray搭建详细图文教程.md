@@ -34,12 +34,12 @@ V2Ray(Project V) 相对于 Shadowsocks，V2Ray 更像全能选手，拥有更多
 
 # 购买一个VPS
 想要搭建 V2Ray， 拥有一个 VPS 是必需的。
-我们推荐使用：搬瓦工（Bandwagon Host） VPS 来搭建 V2Ray，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 等线路，支持支付宝付款，当然也是支持退款的！
 
-备注：按住 Ctrl + 单击， 即可在新窗口打开链接
+我们推荐使用：搬瓦工（Bandwagon Host） VPS 来搭建 V2Ray，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 等线路，支持支付宝付款，当然也是支持退款的！
 
 推荐购买的搬瓦工套餐如下
 (省略)
+
 选择哪个套餐？如果你不知道选择哪个套餐
 下面这是最常见的购买套餐
 线路	CPU	内存	硬盘	带宽	流量	价格	链接
@@ -52,7 +52,7 @@ CN2 GIA	2 核	1 GB	20 GB	2.5 G	1000GB / 月	$49.99 / 季	购买
 哪个套餐好？
 一般来说，推荐购买 香港线路 或 CN2 GIA 线路，或者哪个便宜选择那个，说着当然如果你使用量比较多或者想要分享给同学和朋友一起用的话，选择合适的套餐即可。又或者你土豪的话，选择最贵的也行。
 
-VPS 速度：香港线路 > 日本线路 > CN2 GIA 线路 > CN2 线路 > 普通线路
+**VPS 速度：香港线路 > 日本线路 > CN2 GIA 线路 > CN2 线路 > 普通线路**
 
 香港套餐 VPS 的速度最快。 如果你非常在乎速度的话，建议购买香港线路的 VPS，当然，但价格贵，流量相对其他套餐来说也是比较少的……退一步的选择是 CN2 GIA 线路，这个线路的速度也比较好。
 
@@ -83,8 +83,8 @@ Add to Cart
 
 然后点击Add To Cart
 
-结算
-推荐使用搬瓦工 6.58% 优惠码：BWH3HYATVBJW
+# 结算
+**推荐使用搬瓦工 6.58% 优惠码：BWH3HYATVBJW**
 
 这个优惠码是搬瓦工目前最高优惠的优惠码
 输入优惠码之后点击 Validate Code >>
@@ -102,12 +102,12 @@ Checkout now
 不要忘了勾上 I have read and agree to the Terms of Service
 然后 Complete Order
 
-付款
+**付款**
 点击 Pay now
 之后便会跳转到支付宝付款界面，完成付款即可
 
-Pay now
-获取VPS信息
+
+# 获取VPS信息
 备注：按住 Ctrl + 单击， 即可在新窗口打开链接
 
 确保你已经成功付款之后
@@ -116,27 +116,24 @@ Pay now
 如果出现以下界面，稍等一会，等待资源分配即可。
 
 Task in progress
+
 等待两三分钟，刷新一下。
 这是已经在运行的界面，请记下 IP address然后点击 stop
 
-停止VPS
 当出现：Great Success! Virtual server will stop in a few seconds. 相关提示
 证明 VPS 已经停止了，我们需要重装一个系统。点击左边的 Install new OS
 之后选择 debian-9-x86_64
 再勾上：I agree that all existing data on my VPS will be lost.
 然后点击 Reload
 
-Install new OS
 当点击 Reload 之后，稍等片刻将会出现下图所示的界面，
 请务必记下： You will need a new root password to access your VPS：xxxx
 还有：New SSH Port:
 一个是root密码，一个是SSH端口
 
-Reload
 OK，这时我们已经获取到VPS的信息了。
 
-安装 Xshell
-备注：按住 Ctrl + 单击， 即可在新窗口打开链接
+# 安装 Xshell
 
 Xshell 是一个易用的 SSH 客户端，要登录 VPS，当然需要 SSH 客户端
 
@@ -144,81 +141,75 @@ Xshell 下载链接点我
 
 这是一个绿色版本的 Xshell ，打开链接后，就点击 下载，下载好了之后，就双击打开，然后点击 浏览... 可以选择解压的路径，比如说 D 盘，之后再选择 解压 即可。
 
-解压 Xshell
 然后在解压的目录找到 Xshell+Xftp 绿色版本 文件夹，打开它，之后找到 !安装.bat 并且右键选择 以管理员身份运行，安装完成后会有一个提示窗口，关闭即可。这样来就安装好了 Xshell
 
-安装 Xshell
-登录VPS
+# 登录VPS
 在桌面找到 Xshell ，打开它，新建一个会话。
 
-新建会话
 主机写上你的 VPS IP 地址，端口写上 SSH 端口。
 
-new
 之后点击 用户身份验证，用户名：root，密码：你的 root 密码。然后点击确定
 
-user-and-passwd
 之后选择连接。
 
-连接
 然后会提示SSH安全警告，选择，接受并保存。
 
-SSH 安全警告
 这是登录成功后的界面
 
-登陆成功
-安装 V2Ray
+
+# 安装 V2Ray
 输入下面命令回车，你可以复制过去，然后在 Xshell 界面按 Shift + Insert 即可粘贴，不能按 Ctrl + V 的。。
 
-bash <(curl -s -L https://git.io/v2ray.sh)
+`bash <(curl -s -L https://git.io/v2ray.sh)`
 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl
-ubuntu/debian 系统安装 Curl 方法: apt-get update -y && apt-get install curl -y
-centos 系统安装 Curl 方法: yum update -y && yum install curl -y
+
+ubuntu/debian 系统安装 Curl 方法: 
+`apt-get update -y && apt-get install curl -y`
+
+centos 系统安装 Curl 方法: 
+`yum update -y && yum install curl -y`
+
 安装好 curl 之后就能安装脚本了
 
 然后选择安装，即是输入 1 回车
 选择传输协议，如果没有特别的需求，使用默认的 TCP 传输协议即可，直接回车
 选择端口，如果没有特别的需求，使用默认的端口即可，直接回车
 是否屏蔽广告，除非你真的需要，一般来说，直接回车即可
-
-安装 V2Ray
+![image](https://user-images.githubusercontent.com/34707028/153759397-83ed5d59-79ef-4fb3-b31b-32306b6f1fd2.png)
 是否配置 Shadowsocks ，如果不需要就直接回车，否则就输入 Y 回车
 Shadowsocks 端口，密码，加密方式这些东西自己看情况配置即可，我个人当然是全部直接回车。。
 OK，按回车继续
-
-配置 Shadowsocks
+![image](https://user-images.githubusercontent.com/34707028/153759419-16f8e9d5-1336-4592-a0b5-ac887f7e32ce.png)
 安装信息，如果确保没有什么问题了，按回车继续
-
-安装信息
+![image](https://user-images.githubusercontent.com/34707028/153759431-88301d1a-c738-4b5f-be14-94ff710181ac.png)
 (备注，安装信息会因你的配置而变化..不用在乎这截图)
 (备注，由于我懒…脚本显示的一些信息可能会跟上面的截图有少许不同，但实际上都是很简单明了的)
 
-V2Ray 安装完成
+# V2Ray 安装完成
 OK，此时 V2Ray 已经安装完成了。
-
-V2Ray 安装完成
+![image](https://user-images.githubusercontent.com/34707028/153759452-5b862740-56d4-4a2e-b71f-b29f7dc18f54.png)
 如上图所示，V2Ray 配置信息，Shadowsocks 配置信息都有了
 如果你使用过 Shadowsocks ，那么现在你可以测试一下 Shadowsocks 配置了，看看是否能正常使用。
 如果你使用过 V2Ray 某些客户端，那么现在也可以测试一下配置了。
 (备注，可能某些 V2Ray 客户端的选项或描述略有不同，但事实上，上面的 V2Ray 配置信息已经足够详细，由于客户端的不同，请对号入座。)
 
-V2Ray 客户端使用教程
+# V2Ray 客户端使用教程
 暂停一下，我想，看这篇的孩子多数都是萌新，由于 V2Ray 已经安装完成了，所以此时你应该尝试使用 V2Ray 来连接上真正的互联网了。
 
 Windows
 V2RayN使用教程
 
-V2Ray 管理面板
+# V2Ray 管理面板
 现在可以尝试一下输入 v2ray 回车，即可管理 V2Ray
+![image](https://user-images.githubusercontent.com/34707028/153759471-2bb18e77-9e04-4257-a3db-38a9fdebe512.png)
 
-V2Ray 管理面板
-TCP 阻断
+# TCP 阻断
 如果你觉得你的小鸡出现了这种情况，那么可以尝试使用 UDP 协议相关的 mKCP
 当然，用了我的脚本那是很简单的啦，直接输入 v2ray config 然后选择修改 V2Ray 传输协议
 之后再选择 mKCP 相关的就行咯
 备注：使用 mKCP 或许还可以提高速度，但由于 UDP 的原因也许会被运营商 Qos，这是无解的。
 
-快速管理 V2Ray
+# 快速管理 V2Ray
 v2ray info 查看 V2Ray 配置信息
 v2ray config 修改 V2Ray 配置
 v2ray link 生成 V2Ray 配置文件链接
@@ -236,82 +227,74 @@ v2ray update 更新 V2Ray
 v2ray update.sh 更新 V2Ray 管理脚本
 v2ray uninstall 卸载 V2Ray
 
-优化 V2Ray
+# 优化 V2Ray
 由于本人的脚本在 Debian9 系统会自动开启 BBR 优化加速了，所以不需要再安装 BBR 优化了，
 如果你还是觉得网络比较慢的话，你可以尝试使用含有 mKCP 的传输协议，这个 mKCP 的东东，简单一点说就像 Kcptun 一样加速，并且还能进行伪装 (可选)，但是由于 mKCP 是使用 UDP 协议的，也许运营商会限速得更加厉害，网络变得更加慢。但不管怎么样，你都可以随时尝试一下。
-服务器输入 v2ray config 回车，然后选择 修改 V2Ray 传输协议，再接着选择 mKCP 相关的传输协议即可
-如果你是使用其他商家的 VPS 并且是按照此教程流程来安装 V2Ray 的话，那么你可以输入 v2ray bbr 回车，然后选择安装 BBR 或者 锐速 来优化 V2Ray
+服务器输入 **v2ray config** 回车，然后选择 修改 V2Ray 传输协议，再接着选择 mKCP 相关的传输协议即可
+如果你是使用其他商家的 VPS 并且是按照此教程流程来安装 V2Ray 的话，那么你可以输入 **v2ray bbr **回车，然后选择安装 BBR 或者 锐速 来优化 V2Ray
 只是还想再啰嗦一下，如果你是使用国际大厂的 VPS，并且是按照此教程流程来安装 V2Ray 的话，请自行在安全组 (防火墙) 开放端口和 UDP 协议 (如果你要使用含有 mKCP 的传输协议)
 
-WebSocket + TLS
+# WebSocket + TLS
 实现 WebSocket + TLS 超级无敌简单，前提是要拥有一个能正常解析的域名 (并且知道怎么解析域名)
-服务器输入 v2ray config 回车，然后选择 修改 V2Ray 传输协议，再选择 WebSocket + TLS，即是输入 4，接着输入你的域名，然后我都懒得说了，脚本都那么简单明了，我还瞎BB干嘛…
+服务器输入 **v2ray config **回车，然后选择 修改 V2Ray 传输协议，再选择 WebSocket + TLS，即是输入 4，接着输入你的域名，然后我都懒得说了，脚本都那么简单明了，我还瞎BB干嘛…
 哈哈…可能有不少人在折腾 V2Ray 实现 WS + TLS 的时候真的是搞到很蛋痛咯，有些人的教程可能说得不是很清楚，或者是直接忽略小白萌新这些亲爱的用户，嗯，小白们好好加油吧，请尽量多学一些基础知识，别总是做伸手党，对于毫无交集的陌生人，人家并没有任何义务要帮你的啊
 偷偷跟你说…使用 WebSocket + TLS 会有断流的问题
 多说一句，不要被某些人带节奏，WS + TLS 并不是 V2Ray 的神级配置，该墙还是会墙，墙你不需要理由
 备注一下啦，这里我没写怎么教你注册域名啦，怎么解析域名啦，如果你真的想要使用 WebSocket + TLS，那就 自己谷歌摸索一下，其实好简单的啦！
 我本人并没有在使用 WS + TLS (WebSocket + TLS)，我用 TCP，就是用一键脚本全程回车的那种懒人
 
-HTTP/2
+# HTTP/2
 实现 HTTP/2 (h2) 也超级无敌简单，和 WebSocket + TLS 一样，也就是只要一个域名就够
 服务器输入 v2ray config 回车，然后选择 修改 V2Ray 传输协议，再选择 HTTP/2，即是输入 16，然后………看上面的 WebSocket + TLS 的相关。
 备注一下，HTTP/2 相比 WS + TLS (WebSocket + TLS) ，在浏览网页时有一些优势。速度是差不多的啦
 
-mKCP
+# mKCP
 mKCP 这个东东其实就是 KCP 协议，反正你知道是能提速的就行，但是不保证都能提速，还能避免 TCP 阻断，但是也可以会被运营商 Qos.
 使用方法：服务器输入 v2ray config 回车，然后选择 修改 V2Ray 传输协议，之后再选择 mKCP 相关的就行
 
-搬瓦工 VPS 速度慢
+# 搬瓦工 VPS 速度慢
 由于本教程使用了 搬瓦工 VPS 做为教程的一部分，那么相信有些新接触 VPS 的同学可能会是按照教程使用了 搬瓦工 VPS 翻墙。
 如果你觉得搬瓦工 VPS 速度慢，你可以尝试修改一下端口，服务器输入 v2ray config ，，然后选择 修改 V2Ray 端口 即可，建议使用常见的端口，比如说 443，当然，为了更加安全隐蔽，你可以直接尝试使用 WebSocket + TLS 或者 HTTP/2 协议，但是使用这两个协议对于没有接触过 域名 的同学相对来说会是比较困难的。
 搬瓦工 VPS 速度慢的一个主要原因可能会是因为端口限速，如果你已经修改端口为 443，速度还是慢的话，我建议你尝试使用 mKCP 协议。
 
-Telegram 专用代理
-重要提醒：不建议使用 V2Ray 的 MTProto 代理！
+# Telegram 专用代理
+重要提醒：不建议使用 V2Ray 的 MTProto 代理！（内置的Telegram配置不要使用了  v2ray tg）
 推荐使用： https://github.com/cutelua/mtg-dist
 
-如果你在使用 Telegram 的话，你可以配置一个 Telegram 的专用代理，这样来，在某些情况下你就不需要再开一个代理软件了。
-输入 v2ray tg 即可配置 TG 专用代理
-配置 Telegram MTProto
-
-配置Telegram MTProto
-Telegram MTProto 配置信息
-
-Telegram MTProto 配置信息
-V2Ray 多用户
+# V2Ray 多用户
 目前此 V2Ray 一键脚本只支持配置一个 V2Ray 账号…一个 Shadowsocks 账号
 说着当然，如果你是大佬，配置 多用户 这种事，不是分分钟的事么？
 
-查看配置 / 修改配置 / 端口 / 传输协议…… ？
+# 查看配置 / 修改配置 / 端口 / 传输协议…… ？
 请看上面的快速管理。。。或者直接输入 v2ray 回车，找到你想要执行的功能。
 
-哪个传输协议好？
+# 哪个传输协议好？
 心中无杂念，用 TCP
 ISP 常作怪，用 动态端口
 小鸡速度不好，用 mKCP
 处子之身，用 WS + TLS
 
-V2Ray 脚本说明
+# V2Ray 脚本说明
 V2Ray 一键安装脚本
 
-反馈问题
+# 反馈问题
 请先查阅：V2Ray 一键安装脚本疑问集合
 Telegram 群组： https://t.me/blog233
 Github 反馈： https://github.com/233boy/v2ray/issues
 任何有关于 V2Ray 的问题，请自行到 V2Ray 官方反馈。
 目前只支持配置一个 V2Ray 账号…一个 Shadowsocks 账号。。不支持 SSR。。
 
-分享
+# 分享
 如果这篇文章对你帮助的话，记得分享给你的小伙伴们。
 
-其他
+# 其他
 请勿违反国家法律法规，否则后果自负！
 低调低调低调。
 
-资助 V2Ray
+# 资助 V2Ray
 如果你觉得 V2Ray 很好用，能解决你的某些问题，请考虑 资助 V2Ray 发展 。
 
-结束
+# 结束
 我有写少了什么吗？我这种小小白萌新看了这教程都觉得很明白了啊。
 一次不会，那么就两次，还是不会，那就再来一次。可还是不会啊？大佬请收下我的膝盖。
 
